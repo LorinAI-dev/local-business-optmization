@@ -1,0 +1,18 @@
+project_id = "orlovkocktcjjchcduqo"
+
+[functions]
+
+[functions.claim-start]
+verify_jwt = false
+
+[functions.claim-verify]
+verify_jwt = false
+
+[functions.voucher-status]
+verify_jwt = true
+
+[functions.voucher-redeem]
+verify_jwt = true
+
+[functions.broadcast]
+verify_jwt = true
